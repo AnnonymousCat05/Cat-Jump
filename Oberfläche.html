@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Jump Cat</title>
+  <link rel="icon" type="image/png" href="Lilly.png">
+  <style>
+    body {
+      background-image: url(/Background.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      margin: 0;
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+      /* wichtig! */
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      gap: 20px;
+    }
+
+    canvas {
+      border: 2px solid #333;
+      background-color: #f0f8ff;
+      border-radius: 5%;
+    }
+
+    .button {
+      background-color: #a16ad4;
+
+      color: white;
+      display: inline-block;
+      padding: 15px 32px;
+      font-size: 30px;
+      width: 300px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: none;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .button:hover {
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+  </style>
+</head>
+
+<body>
+  <canvas id="gameCanvas" width="400" height="600">
+    <script src="game.js" defer></script>
+  </canvas>
+  <audio id="bgMusic" src="Bubblegum.mp3" loop></audio>
+
+</body>
+
+</html>
